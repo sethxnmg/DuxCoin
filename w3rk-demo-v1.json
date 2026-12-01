@@ -1,0 +1,20 @@
+{
+  "rubric_version": "w3rk-demo-1",
+  "purpose": "Demonstration scoring rubric only. Ratings require human-supplied evidence and are not proof of objective utility, safety, or market value.",
+  "criteria": {
+    "usability": {"weight": 0.20, "description": "Can intended users apply the document?"},
+    "completeness": {"weight": 0.15, "description": "Does it include the required information?"},
+    "safety_evidence": {"weight": 0.20, "description": "Are relevant safety claims supported by evidence? This is not safety certification."},
+    "productivity": {"weight": 0.15, "description": "Is there evidence it improves time, effort, cost, or error rates?"},
+    "reusability": {"weight": 0.15, "description": "Can others reuse or build on it under the applicable rights?"},
+    "network_contribution": {"weight": 0.15, "description": "Is there evidence of verified use or support of related work?"}
+  },
+  "rating_scale": "0 through 100 inclusive",
+  "formula": "weighted arithmetic mean of all six ratings",
+  "demo_reward": {
+    "score_threshold": 70,
+    "credits_per_score_point": 0.1,
+    "maximum_credits_per_review": 20,
+    "notice": "Credits are local prototype accounting entries, not transferable tokens or money."
+  }
+}
