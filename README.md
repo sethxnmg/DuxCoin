@@ -1,4 +1,4 @@
-﻿# Deltacoin Prototype
+# Deltacoin Prototype
 
 Local Python prototype for **document provenance, W3rk scoring, reference price checks, and simulated token records**.
 
