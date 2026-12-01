@@ -12,5 +12,8 @@ dependencies = []
 [project.scripts]
 deltacoin = "deltacoin.cli:main"
 
-[tool.setuptools.packages.find]
-include = ["deltacoin*"]
+[tool.setuptools]
+packages = ["deltacoin"]
+
+[tool.setuptools.package-dir]
+deltacoin = "."
